@@ -1,20 +1,16 @@
 {
-  "Config.EnableCategories.Name": "パワーカテゴリーを有効にする",
-  "Config.EnableCategories.Description": "無効にした場合、スペシャルアイテム＆パワーのタブにカテゴリーが追加されず、バニラと同じように表示されます。無効にしても、パワーを追加するMODの効果自体は適用されます。",
-
-  "Config.ParseModNames.Name": "MOD名の解析",
-  "Config.ParseModNames.Description": "Special Power UtilitiesをサポートしていないMODは、パワーに設定されているIDからMOD名を解析する。無効にした場合、その他カテゴリーに配置されます。",
-
-  "Config.EnableMiscCategory.Name": "その他カテゴリを有効にする",
-  "Config.EnableMiscCategory.Description": "カテゴリー設定がされていないパワーを、その他カテゴリに分類する。無効にした場合、Stardew Valleyのバニラパワーと同じ場所に配置されます。",
-
-  "Config.UseVanillaMenu.Name": "バニラのメニューを使用",
-  "Config.UseVanillaMenu.Description": "バニラのスペシェルアイテム＆パワーのメニューを使用する。有効にすると、Special Power Utilitiesのカスタムメニューは使用されなくなる。カテゴリは表示されず、MOD作者によって使用不可とされた権限も表示されません。ただし、パワーの効果自体は適用されます。",
-
-  "Config.StripelessBooks.Name": "ストライプの削除",
-  "Config.StripelessBooks.Description": "本を読んだときに流れるアニメーションで、本から2本のストライプを消す。",
-
-  "HoverText.StardewValley": "Stardew Valley",
+  "Config.EnableCategories.Name": "パワーをカテゴリ別に表示する",
+  "Config.EnableCategories.Description": "オフにすると、「スペシャルアイテム＆パワー」タブはゲーム標準と同じように表示されます。Special Power Utilitiesの内部機能を利用するMODの効果は引き続き適用されます。",
+  "Config.ParseModNames.Name": "パワーのIDからMOD名を推定する",
+  "Config.ParseModNames.Description": "Special Power Utilitiesに明示的に対応していないMODについて、パワーのIDからMOD名を推定します。オフにすると、未対応のパワーはその他のMOD用カテゴリに分類されます。",
+  "Config.EnableMiscCategory.Name": "その他のMOD用カテゴリを表示する",
+  "Config.EnableMiscCategory.Description": "専用カテゴリのないパワーをその他のMOD用カテゴリにまとめます。オフにすると、ゲーム標準のパワーと同じ場所に表示されます。",
+  "Config.UseVanillaMenu.Name": "ゲーム標準のメニューを使う",
+  "Config.UseVanillaMenu.Description": "「スペシャルアイテム＆パワー」タブをゲーム標準のメニューで表示します。オンにすると、カテゴリや、MOD作者が利用不可に設定したパワーは表示されません。パワーの効果は引き続き適用されます。",
+  "Config.StripelessBooks.Name": "読書時の本の帯を消す",
+  "Config.StripelessBooks.Description": "本を読むアニメーションで、本に入っている2本の帯を消します。",
+  "HoverText.StardewValley": "スターデューバレー",
   "HoverText.Misc": "その他",
-  "HoverText.Unavailable": "使用不可"
+  "HoverText.Unavailable": "利用不可",
+  "COMPAT_HoverText.UnlockableBundles": "財布に入る通貨"
 }
